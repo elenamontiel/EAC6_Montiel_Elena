@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html><head><title>Python: module exercicis.ex5</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+</head><body bgcolor="#f0f0f8">
+
+<table width="100%" cellspacing=0 cellpadding=2 border=0 summary="heading">
+<tr bgcolor="#7799ee">
+<td valign=bottom>&nbsp;<br>
+<font color="#ffffff" face="helvetica, arial">&nbsp;<br><big><big><strong><a href="exercicis.html"><font color="#ffffff">exercicis</font></a>.ex5</strong></big></big></font></td
+><td align=right valign=bottom
+><font color="#ffffff" face="helvetica, arial"><a href=".">index</a><br><a href="file:/home/dockeria/M3/U5/EAC6_Montiel_Elena/src/exercicis/ex5.py">/home/dockeria/M3/U5/EAC6_Montiel_Elena/src/exercicis/ex5.py</a></font></td></tr></table>
+    <p><tt>Exercici&nbsp;5:&nbsp;Entrenament&nbsp;de&nbsp;la&nbsp;CNN&nbsp;amb&nbsp;data&nbsp;augmentation&nbsp;i&nbsp;normalització.</tt></p>
+<p>
+<table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
+<tr bgcolor="#aa55cc">
+<td colspan=3 valign=bottom>&nbsp;<br>
+<font color="#ffffff" face="helvetica, arial"><big><strong>Modules</strong></big></font></td></tr>
+    
+<tr><td bgcolor="#aa55cc"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<td width="100%"><table width="100%" summary="list"><tr><td width="25%" valign=top><a href="config.html">config</a><br>
+<a href="torch.nn.html">torch.nn</a><br>
+</td><td width="25%" valign=top><a href="torch.optim.html">torch.optim</a><br>
+<a href="os.html">os</a><br>
+</td><td width="25%" valign=top><a href="matplotlib.pyplot.html">matplotlib.pyplot</a><br>
+<a href="torch.html">torch</a><br>
+</td><td width="25%" valign=top><a href="torchvision.html">torchvision</a><br>
+<a href="torchvision.transforms.html">torchvision.transforms</a><br>
+</td></tr></table></td></tr></table><p>
+<table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
+<tr bgcolor="#eeaa77">
+<td colspan=3 valign=bottom>&nbsp;<br>
+<font color="#ffffff" face="helvetica, arial"><big><strong>Functions</strong></big></font></td></tr>
+    
+<tr><td bgcolor="#eeaa77"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<td width="100%"><dl><dt><a name="-desar_grafiques_entrenament"><strong>desar_grafiques_entrenament</strong></a>(historial)</dt><dd><tt>Desa&nbsp;les&nbsp;gràfiques&nbsp;d'evolució&nbsp;de&nbsp;loss&nbsp;i&nbsp;accuracy&nbsp;a&nbsp;img/.</tt></dd></dl>
+ <dl><dt><a name="-entrenar_o_carregar_model"><strong>entrenar_o_carregar_model</strong></a>(ruta_model='model/cnn_cifar10.pth', epoques=15, batch_size=128, lr=0.001)</dt><dd><tt>Entrena&nbsp;el&nbsp;model&nbsp;CNN&nbsp;o&nbsp;el&nbsp;carrega&nbsp;des&nbsp;de&nbsp;disc&nbsp;si&nbsp;ja&nbsp;existeix.</tt></dd></dl>
+ <dl><dt><a name="-obtenir_dataloaders"><strong>obtenir_dataloaders</strong></a>(ruta_dades='./data', batch_size=128)</dt><dd><tt>Prepara&nbsp;els&nbsp;DataLoaders&nbsp;amb&nbsp;data&nbsp;augmentation&nbsp;i&nbsp;normalització&nbsp;CIFAR-10.</tt></dd></dl>
+</td></tr></table><p>
+<table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
+<tr bgcolor="#55aa55">
+<td colspan=3 valign=bottom>&nbsp;<br>
+<font color="#ffffff" face="helvetica, arial"><big><strong>Data</strong></big></font></td></tr>
+    
+<tr><td bgcolor="#55aa55"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<td width="100%"><strong>BATCH_SIZE</strong> = 128<br>
+<strong>EPOQUES</strong> = 15<br>
+<strong>LR</strong> = 0.001<br>
+<strong>RUTA_DADES</strong> = './data'<br>
+<strong>RUTA_MODEL</strong> = 'model/cnn_cifar10.pth'</td></tr></table>
+</body></html>
