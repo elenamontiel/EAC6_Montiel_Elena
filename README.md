@@ -6,29 +6,56 @@
 ## Estructura del projecte
 
 ```text
-EAC6_Montiel_Elena/
-├── src/
-│   ├── main.py
-│   ├── config.py
-│   └── exercicis/
-│       ├── ex1.py
-│       ├── ex2.py
-│       ├── ex3.py
-│       ├── ex4.py
-│       ├── ex5.py
-│       └── ex6.py
-├── data/
-├── img/
-├── model/
-├── tests/
-│   └── tests_ex4.py
-├── doc/
-├── captures/
-├── requirements.txt
-├── README.md
-└── LICENSE
+EAC6_Montiel_Elena
+|-- LICENSE
+|-- README.md
+|-- captures
+|   |-- Montiel_Sanchez_Elena_Captura_Fitxers.png
+|   |-- Montiel_Sanchez_Elena_Captura_Pylint.png
+|   |-- Montiel_Sanchez_Elena_Captura_Pylint_2.png
+|   |-- Montiel_Sanchez_Elena_Captura_Pylint_3.png
+|   |-- Montiel_Sanchez_Elena_Captura_Pylint_4.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex1.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex2.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex3.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex4_i_5.png
+|   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex6.png
+|   `-- Montiel_Sanchez_Elena_Captura_Tests.png
+|-- doc
+|   |-- config.html
+|   |-- exercicis.ex1.html
+|   |-- exercicis.ex2.html
+|   |-- exercicis.ex3.html
+|   |-- exercicis.ex4.html
+|   |-- exercicis.ex5.html
+|   |-- exercicis.ex6.html
+|   |-- exercicis.html
+|   `-- main.html
+|-- img
+|   |-- grafica_ex2_Elena_Montiel_20261213_184317.png
+|   |-- grafica_ex3_Elena_Montiel_20261213_184317.png
+|   |-- grafica_ex5_Elena_Montiel_20261213_184317.png
+|   `-- grafica_ex6_Elena_Montiel_20261213_184317.png
+|-- model
+|   `-- cnn_cifar10.pth
+|-- requirements.txt
+|-- src
+|   |-- __init__.py
+|   |-- config.py
+|   |-- exercicis
+|   |   |-- __init__.py
+|   |   |-- ex1.py
+|   |   |-- ex2.py
+|   |   |-- ex3.py
+|   |   |-- ex4.py
+|   |   |-- ex5.py
+|   |   `-- ex6.py
+|   `-- main.py
+`-- tests
+    |-- __init__.py
+    `-- tests_ex4.py
 ```
-
 
 ## Instal·lació en un entorn venv net
 
