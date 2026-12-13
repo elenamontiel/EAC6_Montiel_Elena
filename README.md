@@ -113,9 +113,6 @@ git push -u origin main
 (Substitueix USUARI pel teu nom d'usuari de GitHub i assegura't de tenir un .gitignore adequat perquè no es pugin fitxers pesants o temporals innecessaris.)
 
 
-
-## Referències
-
 ## Referències
 
 - PyTorch: https://pytorch.org/docs/stable/index.html
