@@ -22,6 +22,17 @@ EAC6_Montiel_Elena
 |   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex4_i_5.png
 |   |-- Montiel_Sanchez_Elena_Captura_Resultats_ex6.png
 |   `-- Montiel_Sanchez_Elena_Captura_Tests.png
+|-- data
+|   |-- cifar-10-batches-py
+|   |   |-- batches.meta
+|   |   |-- data_batch_1
+|   |   |-- data_batch_2
+|   |   |-- data_batch_3
+|   |   |-- data_batch_4
+|   |   |-- data_batch_5
+|   |   |-- readme.html
+|   |   `-- test_batch
+|   `-- cifar-10-python.tar.gz
 |-- doc
 |   |-- config.html
 |   |-- exercicis.ex1.html
